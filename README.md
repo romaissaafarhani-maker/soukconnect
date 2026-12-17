@@ -7,7 +7,7 @@ Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA,
 
 | Nom | Compte GitHub | Rôle au TP1 |
 |---|---|---|
-| ROMAISSAA FARHANI  | https://github.com/romaissaafarhani-maker | pilote |
+| ROMAISSAA FARHANI  | https://github.com/romaissaafarhani-maker | pilote et relectrice (travail en solo) |
 
 
 ## Installer le projet
