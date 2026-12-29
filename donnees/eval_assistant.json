@@ -12,5 +12,6 @@
   {"question": "Quelle référence indiquer sur mon virement ?", "source": "paiement.md › Paiement par virement"},
   {"question": "Comment utiliser un code promo ?", "source": "paiement.md › Codes promo"},
   {"question": "Quelle commission prend la plateforme ?", "source": "cooperatives.md › Commerce équitable"},
-  {"question": "Comment contacter une coopérative ?", "source": "cooperatives.md › Contacter une coopérative"}
+  {"question": "Comment contacter une coopérative ?", "source": "cooperatives.md › Contacter une coopérative"},
+  {"question": "Puis-je retourner un tapis ?", "source": "retours.md › Retourner un article"}
 ]

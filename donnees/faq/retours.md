@@ -2,7 +2,7 @@
 
 ## Retourner un article
 
-Vous disposez de 7 jours après la réception pour retourner un article qui ne vous convient pas. Il doit être renvoyé dans son emballage d'origine, non utilisé. Signalez le retour depuis la page « Mes commandes » avant de renvoyer le colis.
+Vous disposez de 7 jours après la réception pour retourner un article qui ne vous convient pas. Il doit être renvoyé dans son emballage d'origine, non utilisé. Signalez le retour depuis la page « Mes commandes » avant de renvoyer le colis. Exception : un tapis tissé sur mesure n'est ni repris ni échangé.
 
 ## Articles qui ne peuvent pas être retournés
 
