@@ -159,6 +159,7 @@ def poser_question(corps: QuestionIn, etat: EtatInjecte):
     reponse = etat.assistant.repondre(corps.question)
     return ReponseDto(reponse=reponse.texte, sources=reponse.sources, score=reponse.score)
 
+
 @routeur.post("/commandes/{numero}/expedition", response_model=CommandeDto, tags=["commandes"])
 def expedier_commande(numero: str, etat: EtatInjecte):
     return CommandeDto.depuis(etat.service_commande.expedier(numero))
