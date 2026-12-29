@@ -8,7 +8,7 @@ from collections.abc import Iterator
 from soukconnect.commande import Commande, StatutCommande
 
 
-class FileVide(Exception):
+class FileVide(Exception):  # noqa: N818
     """On a demandé le premier élément d'une file vide."""
 
 
@@ -65,7 +65,6 @@ class FileChainee[T]:
             noeud = noeud.suivant
 
 
-
 class FileCommandes:
     """Les commandes payées, à préparer dans leur ordre d'arrivée."""
 
@@ -75,7 +74,7 @@ class FileCommandes:
     def ajouter(self, commande: Commande) -> None:
         """Refuse (ValueError) une commande qui n'est pas au statut PAYEE."""
         if commande.statut is not StatutCommande.PAYEE:
-                       raise ValueError(
+            raise ValueError(
                 f"{commande.numero} n'est pas payée : elle ne peut pas entrer dans la file"
             )
         self._file.append(commande)

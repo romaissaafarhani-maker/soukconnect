@@ -17,12 +17,13 @@ class Cooperative:
     """Une coopérative d'artisans qui publie ses produits sur SoukConnect."""
 
     def __init__(self, nom: str, ville: str):
-            if not nom.strip():
-                raise ValueError("Le nom de la coopérative est obligatoire")
-            self._nom = nom.strip()
-            self._ville = ville.strip()
-            self._produits: list[Produit] = []
-            self._skus: set[str] = set()  # TP4 : ensemble = table de hachage, test en O(1)
+        if not nom.strip():
+            raise ValueError("Le nom de la coopérative est obligatoire")
+        self._nom = nom.strip()
+        self._ville = ville.strip()
+        self._produits: list[Produit] = []
+        self._skus: set[str] = set()  # TP4 : ensemble = table de hachage, test en O(1)
+
     @property
     def nom(self) -> str:
         return self._nom
@@ -50,7 +51,3 @@ class Cooperative:
 
     def __repr__(self) -> str:
         return f"Cooperative(nom={self._nom!r}, ville={self._ville!r})"
-
-
-
-
