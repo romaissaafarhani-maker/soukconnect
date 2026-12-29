@@ -1,0 +1,27 @@
+## Résultats mesurés
+
+| n | linéaire (ms) | index (ms) | pop(0) (ms) | popleft (ms) |
+|---|---|---|---|---|
+| 1000 | 0.06996 | 0.00014 | 0.10960 | 0.05150 |
+| 10000 | 0.51290 | 0.00016 | 7.88550 | 0.41760 |
+| 100000 | 8.30034 | 0.00052 | 1077.21950 | 7.12170 |
+
+## Interprétation
+
+**Quand n est multiplié par 10, que deviennent les temps ?**
+
+- Recherche linéaire : environ ×7 puis ×16, donc proche de ×10 (O(n)).
+- Recherche par index : quasi constant, le temps ne dépend pas de n (O(1)).
+- `pop(0)` sur une liste : environ ×72 puis ×137, donc proche de ×100 (O(n²) au total).
+- `popleft` sur un deque : environ ×8 puis ×17, donc proche de ×10 (O(n) au total).
+
+Cela est conforme à mes prédictions : [à compléter avec ce que tu avais prédit,
+et signale honnêtement les écarts éventuels].
+
+**Pourquoi vider une liste avec `pop(0)` est-il lent, alors qu'un seul `pop(0)` paraît instantané ?**
+
+Un seul `pop(0)` décale tous les éléments restants d'une case, ce qui coûte O(n)
+mais reste imperceptible pour un appel unique. Vider la liste exige n appels, et
+chacun décale presque tous les éléments restants : au total environ n²/2
+déplacements. Un deque retire au début en O(1) sans rien décaler, d'où sa
+rapidité, et c'est pourquoi on l'utilise pour une file FIFO.
