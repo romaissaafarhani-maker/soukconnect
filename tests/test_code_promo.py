@@ -3,7 +3,10 @@ from decimal import Decimal
 
 import pytest
 
-from soukconnect.code_promo import CodePromo
+from soukconnect.code_promo import CodePromo, RemiseCodePromo
+from soukconnect.commande import Commande
+from soukconnect.exceptions import CodePromoInvalide
+from soukconnect.panier import Panier
 
 AUJOURD_HUI = date(2026, 3, 15)
 
