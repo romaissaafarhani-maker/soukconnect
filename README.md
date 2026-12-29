@@ -51,3 +51,4 @@ IA.md          journal d'utilisation de l'IA
 ## Fonctionnalités
 
 - US-32 · Alerte de stock bas (moins de 5 unités)
+- Codes promo avec expiration et montant minimum
