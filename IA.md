@@ -2,3 +2,4 @@
 | 2026-12-29 | TP7 | Claude | « Tests pour atteindre la couverture du socle » | Les 3 tests | Rien | test_socle_sprint.py |
 | 2026-12-29 | TP7 | Claude | « Aide-moi pour l'étape 4 (US-32) » | Alerte, AlerteStock | Code proposé par l'IA, tests verts | test_us32_alerte_stock.py |
 | 2026-12-29 | TP7 | Claude | « Relis l'US-32 et aide pour la rétrospective » | Remarques de relecture, sprint.md, revue-de-code.md | Texte proposé par l'IA | - |
+| 2026-12-29 | TP8 | Claude | « Passe à l'étape 3 » | recherche.py (US-33) | Code proposé par l'IA, tests fournis | test_us33_recherche.py |
